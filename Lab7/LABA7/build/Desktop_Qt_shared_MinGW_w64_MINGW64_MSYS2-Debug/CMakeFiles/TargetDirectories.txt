@@ -1,0 +1,9 @@
+C:/QTE/BSUIR-FCSN-IITP-21-25/2 sem/Qt/Lab7/LABA7/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/CMakeFiles/LABA7.dir
+C:/QTE/BSUIR-FCSN-IITP-21-25/2 sem/Qt/Lab7/LABA7/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/CMakeFiles/edit_cache.dir
+C:/QTE/BSUIR-FCSN-IITP-21-25/2 sem/Qt/Lab7/LABA7/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/CMakeFiles/rebuild_cache.dir
+C:/QTE/BSUIR-FCSN-IITP-21-25/2 sem/Qt/Lab7/LABA7/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/CMakeFiles/list_install_components.dir
+C:/QTE/BSUIR-FCSN-IITP-21-25/2 sem/Qt/Lab7/LABA7/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/CMakeFiles/install.dir
+C:/QTE/BSUIR-FCSN-IITP-21-25/2 sem/Qt/Lab7/LABA7/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/CMakeFiles/install/local.dir
+C:/QTE/BSUIR-FCSN-IITP-21-25/2 sem/Qt/Lab7/LABA7/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/CMakeFiles/install/strip.dir
+C:/QTE/BSUIR-FCSN-IITP-21-25/2 sem/Qt/Lab7/LABA7/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/CMakeFiles/LABA7_autogen_timestamp_deps.dir
+C:/QTE/BSUIR-FCSN-IITP-21-25/2 sem/Qt/Lab7/LABA7/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/CMakeFiles/LABA7_autogen.dir

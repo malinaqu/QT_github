@@ -1,0 +1,9 @@
+C:/Users/mvuly/Downloads/38833FF26BA1D.UnigramPreview_g9c9v27vpyspw!App/LABA6/LABA6/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/CMakeFiles/LABA6.dir
+C:/Users/mvuly/Downloads/38833FF26BA1D.UnigramPreview_g9c9v27vpyspw!App/LABA6/LABA6/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/CMakeFiles/edit_cache.dir
+C:/Users/mvuly/Downloads/38833FF26BA1D.UnigramPreview_g9c9v27vpyspw!App/LABA6/LABA6/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/mvuly/Downloads/38833FF26BA1D.UnigramPreview_g9c9v27vpyspw!App/LABA6/LABA6/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/CMakeFiles/list_install_components.dir
+C:/Users/mvuly/Downloads/38833FF26BA1D.UnigramPreview_g9c9v27vpyspw!App/LABA6/LABA6/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/CMakeFiles/install.dir
+C:/Users/mvuly/Downloads/38833FF26BA1D.UnigramPreview_g9c9v27vpyspw!App/LABA6/LABA6/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/CMakeFiles/install/local.dir
+C:/Users/mvuly/Downloads/38833FF26BA1D.UnigramPreview_g9c9v27vpyspw!App/LABA6/LABA6/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/CMakeFiles/install/strip.dir
+C:/Users/mvuly/Downloads/38833FF26BA1D.UnigramPreview_g9c9v27vpyspw!App/LABA6/LABA6/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/CMakeFiles/LABA6_autogen_timestamp_deps.dir
+C:/Users/mvuly/Downloads/38833FF26BA1D.UnigramPreview_g9c9v27vpyspw!App/LABA6/LABA6/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/CMakeFiles/LABA6_autogen.dir

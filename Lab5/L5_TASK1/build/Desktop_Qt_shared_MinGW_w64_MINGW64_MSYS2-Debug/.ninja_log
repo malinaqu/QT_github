@@ -1,0 +1,13 @@
+# ninja log v7
+8	593	8008074892614335	L5_TASK1_autogen/timestamp	e222f88736ceebbd
+8	593	8008074892614335	L5_TASK1_autogen/mocs_compilation.cpp	e222f88736ceebbd
+8	593	8008074892614335	C:/Users/mvuly/Downloads/38833FF26BA1D.UnigramPreview_g9c9v27vpyspw!App/LABA4 KLIANUS/L5_TASK1/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/L5_TASK1_autogen/timestamp	e222f88736ceebbd
+8	593	8008074892614335	C:/Users/mvuly/Downloads/38833FF26BA1D.UnigramPreview_g9c9v27vpyspw!App/LABA4 KLIANUS/L5_TASK1/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/L5_TASK1_autogen/mocs_compilation.cpp	e222f88736ceebbd
+614	1082	8008074893349469	CMakeFiles/L5_TASK1.dir/task2_string.cpp.obj	f858dc33b22cbda5
+601	2072	8008074893219467	CMakeFiles/L5_TASK1.dir/main.cpp.obj	659b2d748ade3a49
+611	2490	8008074893319462	CMakeFiles/L5_TASK1.dir/task2.cpp.obj	89d443a04edfc4cf
+604	2621	8008074893249469	CMakeFiles/L5_TASK1.dir/mainwindow.cpp.obj	298c75834b5369b3
+618	2680	8008074893389474	CMakeFiles/L5_TASK1.dir/task3.cpp.obj	d47a9bb2ececd6aa
+598	2753	8008074893189451	CMakeFiles/L5_TASK1.dir/L5_TASK1_autogen/mocs_compilation.cpp.obj	b6bc96530991393c
+607	3140	8008074893279463	CMakeFiles/L5_TASK1.dir/task1.cpp.obj	243cd1e058212148
+3140	3388	8008074918616760	L5_TASK1.exe	e549006804f93661

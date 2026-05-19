@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-3e4f98f7f366971825de.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "L5_TASK1",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "L5_TASK1::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-L5_TASK1-Debug-86c0eb581a30b3701764.json",
+					"name" : "L5_TASK1",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "L5_TASK1_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-L5_TASK1_autogen-Debug-86403126156a4612679c.json",
+					"name" : "L5_TASK1_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "L5_TASK1_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-L5_TASK1_autogen_timestamp_deps-Debug-a21a999ddfefb057b952.json",
+					"name" : "L5_TASK1_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/yoy/L5_TASK1/build/Desktop_Qt_6_9_3_MinGW_64_bit-u041eu0442u043bu0430u0434u043au0430",
+		"source" : "D:/yoy/L5_TASK1"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

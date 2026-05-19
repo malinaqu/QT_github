@@ -1,0 +1,9 @@
+# ninja log v7
+6	939	8008047898531562	LABA6_autogen/timestamp	529f951ac130fde7
+6	939	8008047898531562	LABA6_autogen/mocs_compilation.cpp	529f951ac130fde7
+6	939	8008047898531562	C:/Users/mvuly/Downloads/38833FF26BA1D.UnigramPreview_g9c9v27vpyspw!App/LABA6/LABA6/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/LABA6_autogen/timestamp	529f951ac130fde7
+6	939	8008047898531562	C:/Users/mvuly/Downloads/38833FF26BA1D.UnigramPreview_g9c9v27vpyspw!App/LABA6/LABA6/build/Desktop_Qt_shared_MinGW_w64_MINGW64_MSYS2-Debug/LABA6_autogen/mocs_compilation.cpp	529f951ac130fde7
+944	2546	8008047899086725	CMakeFiles/LABA6.dir/LABA6_autogen/mocs_compilation.cpp.obj	926ea210cad9e3c8
+948	2572	8008047899116751	CMakeFiles/LABA6.dir/main.cpp.obj	469503acace49615
+951	3058	8008047899156720	CMakeFiles/LABA6.dir/mainwindow.cpp.obj	9587ddf03d18e768
+3059	3283	8008047920223316	LABA6.exe	a6b9fed90098a819

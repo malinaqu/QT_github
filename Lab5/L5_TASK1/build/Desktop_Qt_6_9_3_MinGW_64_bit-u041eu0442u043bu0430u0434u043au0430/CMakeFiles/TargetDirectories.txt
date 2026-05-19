@@ -1,0 +1,9 @@
+D:/yoy/L5_TASK1/build/Desktop_Qt_6_9_3_MinGW_64_bit-u041eu0442u043bu0430u0434u043au0430/CMakeFiles/L5_TASK1.dir
+D:/yoy/L5_TASK1/build/Desktop_Qt_6_9_3_MinGW_64_bit-u041eu0442u043bu0430u0434u043au0430/CMakeFiles/edit_cache.dir
+D:/yoy/L5_TASK1/build/Desktop_Qt_6_9_3_MinGW_64_bit-u041eu0442u043bu0430u0434u043au0430/CMakeFiles/rebuild_cache.dir
+D:/yoy/L5_TASK1/build/Desktop_Qt_6_9_3_MinGW_64_bit-u041eu0442u043bu0430u0434u043au0430/CMakeFiles/list_install_components.dir
+D:/yoy/L5_TASK1/build/Desktop_Qt_6_9_3_MinGW_64_bit-u041eu0442u043bu0430u0434u043au0430/CMakeFiles/install.dir
+D:/yoy/L5_TASK1/build/Desktop_Qt_6_9_3_MinGW_64_bit-u041eu0442u043bu0430u0434u043au0430/CMakeFiles/install/local.dir
+D:/yoy/L5_TASK1/build/Desktop_Qt_6_9_3_MinGW_64_bit-u041eu0442u043bu0430u0434u043au0430/CMakeFiles/install/strip.dir
+D:/yoy/L5_TASK1/build/Desktop_Qt_6_9_3_MinGW_64_bit-u041eu0442u043bu0430u0434u043au0430/CMakeFiles/L5_TASK1_autogen_timestamp_deps.dir
+D:/yoy/L5_TASK1/build/Desktop_Qt_6_9_3_MinGW_64_bit-u041eu0442u043bu0430u0434u043au0430/CMakeFiles/L5_TASK1_autogen.dir
