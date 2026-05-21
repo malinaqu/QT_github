@@ -1,0 +1,11 @@
+debug/main.o
+debug/mainwindow.o
+debug/task1.o
+debug/task2.o
+debug/task2_string.o
+debug/task3.o
+debug/l5_task1_plugin_import.o
+debug/moc_mainwindow.o
+debug/moc_task1.o
+debug/moc_task2.o
+debug/moc_task3.o

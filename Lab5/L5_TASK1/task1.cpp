@@ -9,6 +9,7 @@
 #include <QRadialGradient>
 #include <QLinearGradient>
 #include <QFileDialog>
+#include <QDebug>
 
 // CircularGauge
 CircularGauge::CircularGauge(QWidget *parent)
@@ -17,7 +18,7 @@ CircularGauge::CircularGauge(QWidget *parent)
     , m_maximum(100)
     , m_label("Value")
     , m_suffix("")
-    , m_color(QColor(255, 105, 180))
+    , m_color(QColor(59, 130, 246))
 {
     setMinimumSize(130, 130);
     setMaximumSize(130, 130);
@@ -66,10 +67,10 @@ void CircularGauge::paintEvent(QPaintEvent *event)
 
     QRadialGradient gradient(centerX, centerY, radius);
     gradient.setColorAt(0, QColor(255, 255, 255));
-    gradient.setColorAt(1, QColor(255, 200, 210));
+    gradient.setColorAt(1, QColor(219, 234, 254));
 
     painter.setBrush(gradient);
-    painter.setPen(QPen(QColor(255, 105, 180), 2));
+    painter.setPen(QPen(QColor(59, 130, 246), 2));
     painter.drawEllipse(centerX - radius, centerY - radius, radius * 2, radius * 2);
 
     double angle = (m_value / m_maximum) * 270 - 135;
@@ -84,7 +85,7 @@ void CircularGauge::paintEvent(QPaintEvent *event)
                         static_cast<int>(-135 * 16), static_cast<int>((angle + 135) * 16));
     }
 
-    painter.setPen(QColor(139, 69, 19));
+    painter.setPen(QColor(30, 58, 138));
     QFont valueFont("Arial", 18, QFont::Bold);
     painter.setFont(valueFont);
 
@@ -100,7 +101,7 @@ void CircularGauge::paintEvent(QPaintEvent *event)
     }
 
     painter.setFont(QFont("Arial", 9, QFont::Bold));
-    painter.setPen(QColor(255, 20, 147));
+    painter.setPen(QColor(37, 99, 235));
     QRectF labelRect(centerX - radius, height() - 22, radius * 2, 20);
     painter.drawText(labelRect, Qt::AlignCenter, m_label);
 }
@@ -141,10 +142,10 @@ void VisualKeyboard::paintEvent(QPaintEvent *event)
     QPainter painter(this);
     painter.setRenderHint(QPainter::Antialiasing);
 
-    painter.fillRect(rect(), QColor(255, 250, 255));
+    painter.fillRect(rect(), QColor(239, 246, 255));
 
     if (m_rows.isEmpty()) {
-        painter.setPen(QColor(200, 200, 200));
+        painter.setPen(QColor(191, 219, 254));
         painter.setFont(QFont("Arial", 12));
         painter.drawText(rect(), Qt::AlignCenter, "Выберите язык для отображения клавиатуры");
         return;
@@ -167,7 +168,7 @@ void VisualKeyboard::paintEvent(QPaintEvent *event)
             if (m_highlights.contains(key)) {
                 keyColor = m_highlights[key];
             } else {
-                keyColor = QColor::fromHsl(340 + (i % 4) * 5, 80, 85 + row * 3);
+                keyColor = QColor::fromHsl(215 + (i % 4) * 4, 70, 72 + row * 3);
             }
 
             QPainterPath path;
@@ -178,10 +179,10 @@ void VisualKeyboard::paintEvent(QPaintEvent *event)
             grad.setColorAt(1, keyColor);
 
             painter.fillPath(path, grad);
-            painter.setPen(QPen(QColor(139, 69, 19), 2));
+            painter.setPen(QPen(QColor(30, 58, 138), 2));
             painter.drawPath(path);
 
-            painter.setPen(QColor(0, 0, 0));
+            painter.setPen(QColor(15, 23, 42));
             QFont keyFont("Arial", 12, QFont::Bold);
             painter.setFont(keyFont);
 
@@ -227,62 +228,62 @@ void Task1::setupUI()
     titleLabel->setStyleSheet("QLabel { "
                               "font-size: 24px; "
                               "font-weight: bold; "
-                              "color: #FF69B4; "
+                              "color: #3B82F6; "
                               "padding: 10px; "
-                              "background-color: #FFF0F5; "
+                              "background-color: #EFF6FF; "
                               "border-radius: 10px; "
-                              "border: 2px solid #FFB6C1; }");
+                              "border: 2px solid #BFDBFE; }");
     titleLabel->setWordWrap(true);
     mainLayout->addWidget(titleLabel);
 
     QGroupBox *controlGroup = new QGroupBox("Настройки");
     controlGroup->setStyleSheet("QGroupBox { "
                                 "font-weight: bold; "
-                                "color: #FF1493; "
-                                "border: 2px solid #FFB6C1; "
+                                "color: #2563EB; "
+                                "border: 2px solid #BFDBFE; "
                                 "border-radius: 8px; "
                                 "margin-top: 8px; }");
 
     QHBoxLayout *controlLayout = new QHBoxLayout();
 
     QLabel *langLabel = new QLabel("Язык:");
-    langLabel->setStyleSheet("font-weight: bold; color: #C71585;");
+    langLabel->setStyleSheet("font-weight: bold; color: #1D4ED8;");
 
     langCombo = new QComboBox();
     langCombo->addItems({"Немецкий", "Французский", "Арабский",
                          "Китайский", "Белорусский", "Иврит", "Русский", "Английский"});
     langCombo->setStyleSheet("QComboBox { "
                              "padding: 6px; "
-                             "border: 2px solid #FF69B4; "
+                             "border: 2px solid #3B82F6; "
                              "border-radius: 5px; "
                              "background-color: white; "
                              "font-weight: bold; "
-                             "color: #8B4513; "
+                             "color: #1E3A8A; "
                              "min-width: 150px; }");
 
     startButton = new QPushButton("Старт");
     startButton->setMinimumWidth(100);
     startButton->setStyleSheet("QPushButton { "
-                               "background-color: #FF69B4; "
+                               "background-color: #3B82F6; "
                                "color: white; "
                                "font-weight: bold; "
                                "font-size: 13px; "
                                "padding: 8px; "
                                "border: none; "
                                "border-radius: 5px; }"
-                               "QPushButton:hover { background-color: #FF1493; }"
-                               "QPushButton:pressed { background-color: #C71585; }");
+                               "QPushButton:hover { background-color: #2563EB; }"
+                               "QPushButton:pressed { background-color: #1D4ED8; }");
 
     openFileButton = new QPushButton("Открыть файл");
     openFileButton->setMinimumWidth(120);
     openFileButton->setStyleSheet("QPushButton { "
-                                  "background-color: #FFB6C1; "
-                                  "color: white; "
+                                  "background-color: #BFDBFE; "
+                                  "color: #1E3A8A; "
                                   "font-weight: bold; "
                                   "padding: 8px; "
                                   "border: none; "
                                   "border-radius: 5px; }"
-                                  "QPushButton:hover { background-color: #FF69B4; }");
+                                  "QPushButton:hover { background-color: #3B82F6; }");
 
     controlLayout->addWidget(langLabel);
     controlLayout->addWidget(langCombo);
@@ -293,8 +294,8 @@ void Task1::setupUI()
     QGroupBox *statsGroup = new QGroupBox("Статистика");
     statsGroup->setStyleSheet("QGroupBox { "
                               "font-weight: bold; "
-                              "color: #FF1493; "
-                              "border: 2px solid #FFB6C1; "
+                              "color: #2563EB; "
+                              "border: 2px solid #BFDBFE; "
                               "border-radius: 8px; }");
 
     QHBoxLayout *statsLayout = new QHBoxLayout();
@@ -305,18 +306,18 @@ void Task1::setupUI()
     timeGauge->setLabel("Время");
     timeGauge->setSuffix("сек");
     timeGauge->setMaximum(300);
-    timeGauge->setColor(QColor(255, 105, 180));
+    timeGauge->setColor(QColor(59, 130, 246));
 
     wpmGauge = new CircularGauge();
     wpmGauge->setLabel("Слов/мин");
     wpmGauge->setMaximum(100);
-    wpmGauge->setColor(QColor(255, 20, 147));
+    wpmGauge->setColor(QColor(37, 99, 235));
 
     accuracyGauge = new CircularGauge();
     accuracyGauge->setLabel("Точность");
     accuracyGauge->setSuffix("%");
     accuracyGauge->setMaximum(100);
-    accuracyGauge->setColor(QColor(255, 165, 2));
+    accuracyGauge->setColor(QColor(96, 165, 250));
 
     statsLayout->addWidget(timeGauge);
     statsLayout->addWidget(wpmGauge);
@@ -326,8 +327,8 @@ void Task1::setupUI()
     QGroupBox *textGroup = new QGroupBox("Текст для печати");
     textGroup->setStyleSheet("QGroupBox { "
                              "font-weight: bold; "
-                             "color: #FF1493; "
-                             "border: 2px solid #FFB6C1; "
+                             "color: #2563EB; "
+                             "border: 2px solid #BFDBFE; "
                              "border-radius: 8px; }");
 
     QVBoxLayout *textLayout = new QVBoxLayout();
@@ -339,11 +340,11 @@ void Task1::setupUI()
     textDisplay->setWordWrapMode(QTextOption::WrapAtWordBoundaryOrAnywhere);
     textDisplay->setStyleSheet("QTextEdit { "
                                "background-color: white; "
-                               "border: 2px solid #FFB6C1; "
+                               "border: 2px solid #BFDBFE; "
                                "border-radius: 5px; "
                                "font-size: 16px; "
                                "padding: 10px; "
-                               "color: #8B4513; }");
+                               "color: #1E3A8A; }");
 
     textLayout->addWidget(textDisplay);
     textGroup->setLayout(textLayout);
@@ -355,17 +356,17 @@ void Task1::setupUI()
     inputField->setWordWrapMode(QTextOption::WrapAtWordBoundaryOrAnywhere);
     inputField->setStyleSheet("QTextEdit { "
                               "background-color: white; "
-                              "border: 3px solid #FF69B4; "
+                              "border: 3px solid #3B82F6; "
                               "border-radius: 8px; "
                               "font-size: 18px; "
                               "padding: 10px; "
-                              "color: #C71585; }");
+                              "color: #1D4ED8; }");
 
     QGroupBox *keyboardGroup = new QGroupBox("Клавиатура");
     keyboardGroup->setStyleSheet("QGroupBox { "
                                  "font-weight: bold; "
-                                 "color: #FF1493; "
-                                 "border: 2px solid #FFB6C1; "
+                                 "color: #2563EB; "
+                                 "border: 2px solid #BFDBFE; "
                                  "border-radius: 8px; }");
 
     QVBoxLayout *keyboardLayout = new QVBoxLayout();
@@ -409,14 +410,14 @@ void Task1::initKeyboardLayouts()
 
 void Task1::setupLanguageTexts()
 {
-    languageTexts["Немецкий"] = "Der schnelle braune Fuchs springt über den faulen Hund";
-    languageTexts["Французский"] = "Le rapide renard brun saute par-dessus le chien paresseux";
-    languageTexts["Арабский"] = "الثعلب البني السريع يقفز فوق الكلب الكسول";
-    languageTexts["Китайский"] = "敏捷的棕色狐狸跳过了懒狗";
-    languageTexts["Белорусский"] = "Хуткая карычневая ліса пераскочыла праз лянівага сабаку";
-    languageTexts["Иврит"] = "השועל החום הזריז קופץ מעל הכלب העצלן";
-    languageTexts["Русский"] = "Мечтаю я чтоб море было с пивом;Весёлым, жизнерадостным, игривым;Как здорово, чего там говорить;Пивком из моря жажду утолить, ох!;Мечтаю я отдельно и особо; Чтоб в море том плескалась нежно вобла; И чтоб икрой она была полна;И чтоб была не слишком солона";
-    languageTexts["Английский"] = "The quick brown fox jumps over the lazy dog";
+    languageTexts["Немецкий"] = "klasse objekt funktion array zeiger compiler debug algorithmus";
+    languageTexts["Французский"] = "classe objet fonction tableau pointeur compilateur debogage algorithme";
+    languageTexts["Арабский"] = "برمجة كود كلاس دالة مصفوفة مترجم اختبار خوارزمية";
+    languageTexts["Китайский"] = "编程 代码 类 函数 数组 指针 编译器 调试 算法";
+    languageTexts["Белорусский"] = "клас абект функцыя масіў паказальнік кампілятар адладка алгарытм";
+    languageTexts["Иврит"] = "תכנות קוד מחלקה פונקציה מערך מצביע מהדר בדיקה אלגוריתם";
+    languageTexts["Русский"] = "класс объект функция массив указатель компилятор отладка алгоритм интерфейс контейнер";
+    languageTexts["Английский"] = "class object function array pointer compiler debug algorithm interface container";
 }
 
 QString Task1::generateRandomText(const QString &language)
@@ -591,7 +592,7 @@ void Task1::highlightText()
                                 "font-weight: bold;'>%1</span>").arg(displayText[i]);
             } else {
                 html += QString("<span style='color: #DC143C; "
-                                "background-color: #FFB6C1; "
+                                "background-color: #BFDBFE; "
                                 "font-weight: bold;'>%1</span>").arg(displayText[i]);
             }
         } else {

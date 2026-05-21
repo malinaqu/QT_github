@@ -29,18 +29,18 @@ void Task2::setupUI()
                               "font-weight: bold; "
                               "color: #FFFFFF; "
                               "background: qlineargradient(x1:0, y1:0, x2:1, y2:0, "
-                              "stop:0 #FF1493, stop:1 #FF69B4); "
+                              "stop:0 #2563EB, stop:1 #3B82F6); "
                               "padding: 15px; "
                               "border-radius: 10px; "
-                              "border: 3px solid #C71585; }");
+                              "border: 3px solid #1D4ED8; }");
     mainLayout->addWidget(titleLabel);
 
     // Поля ввода
     QGroupBox *inputGroup = new QGroupBox();
     inputGroup->setTitle(" ВХОДНЫЕ ДАННЫЕ");
     inputGroup->setStyleSheet("QGroupBox { "
-                              "background-color: #FFE4F0; "
-                              "border: 4px solid #FF1493; "
+                              "background-color: #DBEAFE; "
+                              "border: 4px solid #2563EB; "
                               "border-radius: 10px; "
                               "margin-top: 15px; "
                               "padding: 15px; "
@@ -49,7 +49,7 @@ void Task2::setupUI()
                               "subcontrol-origin: margin; "
                               "left: 15px; "
                               "padding: 5px 10px; "
-                              "color: #FF1493; "
+                              "color: #2563EB; "
                               "font-size: 16px; "
                               "font-weight: bold; "
                               "background-color: white; "
@@ -59,12 +59,12 @@ void Task2::setupUI()
     inputLayout->setSpacing(12);
 
     QLabel *label1 = new QLabel("СТРОКА 1:");
-    label1->setStyleSheet("font-weight: bold; color: #C71585; font-size: 14px;");
+    label1->setStyleSheet("font-weight: bold; color: #1D4ED8; font-size: 14px;");
     input1 = new QLineEdit("Hello World");
     input1->setMinimumHeight(45);
     input1->setStyleSheet("QLineEdit { "
                           "padding: 10px; "
-                          "border: 2px solid #FF69B4; "
+                          "border: 2px solid #3B82F6; "
                           "border-radius: 6px; "
                           "background-color: white; "
                           "font-size: 14px; "
@@ -73,12 +73,12 @@ void Task2::setupUI()
     input1->setPlaceholderText("Введите первую строку...");
 
     QLabel *label2 = new QLabel("ТРОКА 2:");
-    label2->setStyleSheet("font-weight: bold; color: #C71585; font-size: 14px;");
+    label2->setStyleSheet("font-weight: bold; color: #1D4ED8; font-size: 14px;");
     input2 = new QLineEdit("C++");
     input2->setMinimumHeight(45);
     input2->setStyleSheet("QLineEdit { "
                           "padding: 10px; "
-                          "border: 2px solid #FF69B4; "
+                          "border: 2px solid #3B82F6; "
                           "border-radius: 6px; "
                           "background-color: white; "
                           "font-size: 14px; "
@@ -94,25 +94,25 @@ void Task2::setupUI()
 
     // Кнопки - Работа с памятью
     QGroupBox *memoryGroup = new QGroupBox("Работа с памятью");
-    memoryGroup->setStyleSheet("QGroupBox { border: 3px solid #FFB6C1; border-radius: 8px; margin-top: 10px; padding: 10px; font-weight: bold; } QGroupBox::title { subcontrol-origin: margin; left: 10px; padding: 3px 8px; color: #FF1493; font-size: 14px; }");
+    memoryGroup->setStyleSheet("QGroupBox { border: 3px solid #BFDBFE; border-radius: 8px; margin-top: 10px; padding: 10px; font-weight: bold; } QGroupBox::title { subcontrol-origin: margin; left: 10px; padding: 3px 8px; color: #2563EB; font-size: 14px; }");
 
     QHBoxLayout *memoryLayout = new QHBoxLayout();
 
     QPushButton *btnMemcpy = new QPushButton("memcpy");
     btnMemcpy->setMinimumHeight(28);
-    btnMemcpy->setStyleSheet("QPushButton { background-color: #FF69B4; color: #000000; font-weight: bold; font-size: 10px; border: 2px solid #C71585; border-radius: 5px; padding: 3px; } QPushButton:hover { background-color: #FF1493; color: #FFFFFF; }");
+    btnMemcpy->setStyleSheet("QPushButton { background-color: #3B82F6; color: #000000; font-weight: bold; font-size: 10px; border: 2px solid #1D4ED8; border-radius: 5px; padding: 3px; } QPushButton:hover { background-color: #2563EB; color: #FFFFFF; }");
 
     QPushButton *btnMemmove = new QPushButton("memmove");
     btnMemmove->setMinimumHeight(28);
-    btnMemmove->setStyleSheet("QPushButton { background-color: #FF69B4; color: #000000; font-weight: bold; font-size: 10px; border: 2px solid #C71585; border-radius: 5px; padding: 3px; } QPushButton:hover { background-color: #FF1493; color: #FFFFFF; }");
+    btnMemmove->setStyleSheet("QPushButton { background-color: #3B82F6; color: #000000; font-weight: bold; font-size: 10px; border: 2px solid #1D4ED8; border-radius: 5px; padding: 3px; } QPushButton:hover { background-color: #2563EB; color: #FFFFFF; }");
 
     QPushButton *btnMemset = new QPushButton("memset");
     btnMemset->setMinimumHeight(28);
-    btnMemset->setStyleSheet("QPushButton { background-color: #FF69B4; color: #000000; font-weight: bold; font-size: 10px; border: 2px solid #C71585; border-radius: 5px; padding: 3px; } QPushButton:hover { background-color: #FF1493; color: #FFFFFF; }");
+    btnMemset->setStyleSheet("QPushButton { background-color: #3B82F6; color: #000000; font-weight: bold; font-size: 10px; border: 2px solid #1D4ED8; border-radius: 5px; padding: 3px; } QPushButton:hover { background-color: #2563EB; color: #FFFFFF; }");
 
     QPushButton *btnMemcmp = new QPushButton("memcmp");
     btnMemcmp->setMinimumHeight(28);
-    btnMemcmp->setStyleSheet("QPushButton { background-color: #FF69B4; color: #000000; font-weight: bold; font-size: 10px; border: 2px solid #C71585; border-radius: 5px; padding: 3px; } QPushButton:hover { background-color: #FF1493; color: #FFFFFF; }");
+    btnMemcmp->setStyleSheet("QPushButton { background-color: #3B82F6; color: #000000; font-weight: bold; font-size: 10px; border: 2px solid #1D4ED8; border-radius: 5px; padding: 3px; } QPushButton:hover { background-color: #2563EB; color: #FFFFFF; }");
 
     memoryLayout->addWidget(btnMemcpy);
     memoryLayout->addWidget(btnMemmove);
@@ -122,25 +122,25 @@ void Task2::setupUI()
 
     // Копирование
     QGroupBox *copyGroup = new QGroupBox("Копирование строк");
-    copyGroup->setStyleSheet("QGroupBox { border: 3px solid #FFB6C1; border-radius: 8px; margin-top: 10px; padding: 10px; font-weight: bold; } QGroupBox::title { subcontrol-origin: margin; left: 10px; padding: 3px 8px; color: #FF1493; font-size: 14px; }");
+    copyGroup->setStyleSheet("QGroupBox { border: 3px solid #BFDBFE; border-radius: 8px; margin-top: 10px; padding: 10px; font-weight: bold; } QGroupBox::title { subcontrol-origin: margin; left: 10px; padding: 3px 8px; color: #2563EB; font-size: 14px; }");
 
     QHBoxLayout *copyLayout = new QHBoxLayout();
 
     QPushButton *btnStrcpy = new QPushButton("strcpy");
     btnStrcpy->setMinimumHeight(28);
-    btnStrcpy->setStyleSheet("QPushButton { background-color: #FF69B4; color: #000000; font-weight: bold; font-size: 10px; border: 2px solid #C71585; border-radius: 5px; padding: 3px; } QPushButton:hover { background-color: #FF1493; color: #FFFFFF; }");
+    btnStrcpy->setStyleSheet("QPushButton { background-color: #3B82F6; color: #000000; font-weight: bold; font-size: 10px; border: 2px solid #1D4ED8; border-radius: 5px; padding: 3px; } QPushButton:hover { background-color: #2563EB; color: #FFFFFF; }");
 
     QPushButton *btnStrncpy = new QPushButton("strncpy");
     btnStrncpy->setMinimumHeight(28);
-    btnStrncpy->setStyleSheet("QPushButton { background-color: #FF69B4; color: #000000; font-weight: bold; font-size: 10px; border: 2px solid #C71585; border-radius: 5px; padding: 3px; } QPushButton:hover { background-color: #FF1493; color: #FFFFFF; }");
+    btnStrncpy->setStyleSheet("QPushButton { background-color: #3B82F6; color: #000000; font-weight: bold; font-size: 10px; border: 2px solid #1D4ED8; border-radius: 5px; padding: 3px; } QPushButton:hover { background-color: #2563EB; color: #FFFFFF; }");
 
     QPushButton *btnStrcat = new QPushButton("strcat");
     btnStrcat->setMinimumHeight(28);
-    btnStrcat->setStyleSheet("QPushButton { background-color: #FF69B4; color: #000000; font-weight: bold; font-size: 10px; border: 2px solid #C71585; border-radius: 5px; padding: 3px; } QPushButton:hover { background-color: #FF1493; color: #FFFFFF; }");
+    btnStrcat->setStyleSheet("QPushButton { background-color: #3B82F6; color: #000000; font-weight: bold; font-size: 10px; border: 2px solid #1D4ED8; border-radius: 5px; padding: 3px; } QPushButton:hover { background-color: #2563EB; color: #FFFFFF; }");
 
     QPushButton *btnStrncat = new QPushButton("strncat");
     btnStrncat->setMinimumHeight(28);
-    btnStrncat->setStyleSheet("QPushButton { background-color: #FF69B4; color: #000000; font-weight: bold; font-size: 10px; border: 2px solid #C71585; border-radius: 5px; padding: 3px; } QPushButton:hover { background-color: #FF1493; color: #FFFFFF; }");
+    btnStrncat->setStyleSheet("QPushButton { background-color: #3B82F6; color: #000000; font-weight: bold; font-size: 10px; border: 2px solid #1D4ED8; border-radius: 5px; padding: 3px; } QPushButton:hover { background-color: #2563EB; color: #FFFFFF; }");
 
     copyLayout->addWidget(btnStrcpy);
     copyLayout->addWidget(btnStrncpy);
@@ -150,21 +150,21 @@ void Task2::setupUI()
 
     // Сравнение
     QGroupBox *compareGroup = new QGroupBox("Сравнение строк");
-    compareGroup->setStyleSheet("QGroupBox { border: 3px solid #FFB6C1; border-radius: 8px; margin-top: 10px; padding: 10px; font-weight: bold; } QGroupBox::title { subcontrol-origin: margin; left: 10px; padding: 3px 8px; color: #FF1493; font-size: 14px; }");
+    compareGroup->setStyleSheet("QGroupBox { border: 3px solid #BFDBFE; border-radius: 8px; margin-top: 10px; padding: 10px; font-weight: bold; } QGroupBox::title { subcontrol-origin: margin; left: 10px; padding: 3px 8px; color: #2563EB; font-size: 14px; }");
 
     QHBoxLayout *compareLayout = new QHBoxLayout();
 
     QPushButton *btnStrcmp = new QPushButton("strcmp");
     btnStrcmp->setMinimumHeight(28);
-    btnStrcmp->setStyleSheet("QPushButton { background-color: #FF69B4; color: #000000; font-weight: bold; font-size: 10px; border: 2px solid #C71585; border-radius: 5px; padding: 3px; } QPushButton:hover { background-color: #FF1493; color: #FFFFFF; }");
+    btnStrcmp->setStyleSheet("QPushButton { background-color: #3B82F6; color: #000000; font-weight: bold; font-size: 10px; border: 2px solid #1D4ED8; border-radius: 5px; padding: 3px; } QPushButton:hover { background-color: #2563EB; color: #FFFFFF; }");
 
     QPushButton *btnStrncmp = new QPushButton("strncmp");
     btnStrncmp->setMinimumHeight(28);
-    btnStrncmp->setStyleSheet("QPushButton { background-color: #FF69B4; color: #000000; font-weight: bold; font-size: 10px; border: 2px solid #C71585; border-radius: 5px; padding: 3px; } QPushButton:hover { background-color: #FF1493; color: #FFFFFF; }");
+    btnStrncmp->setStyleSheet("QPushButton { background-color: #3B82F6; color: #000000; font-weight: bold; font-size: 10px; border: 2px solid #1D4ED8; border-radius: 5px; padding: 3px; } QPushButton:hover { background-color: #2563EB; color: #FFFFFF; }");
 
     QPushButton *btnStrcoll = new QPushButton("strcoll");
     btnStrcoll->setMinimumHeight(28);
-    btnStrcoll->setStyleSheet("QPushButton { background-color: #FF69B4; color: #000000; font-weight: bold; font-size: 10px; border: 2px solid #C71585; border-radius: 5px; padding: 3px; } QPushButton:hover { background-color: #FF1493; color: #FFFFFF; }");
+    btnStrcoll->setStyleSheet("QPushButton { background-color: #3B82F6; color: #000000; font-weight: bold; font-size: 10px; border: 2px solid #1D4ED8; border-radius: 5px; padding: 3px; } QPushButton:hover { background-color: #2563EB; color: #FFFFFF; }");
 
     compareLayout->addWidget(btnStrcmp);
     compareLayout->addWidget(btnStrncmp);
@@ -173,25 +173,25 @@ void Task2::setupUI()
 
     // Прочие
     QGroupBox *otherGroup = new QGroupBox("Прочие функции");
-    otherGroup->setStyleSheet("QGroupBox { border: 3px solid #FFB6C1; border-radius: 8px; margin-top: 10px; padding: 10px; font-weight: bold; } QGroupBox::title { subcontrol-origin: margin; left: 10px; padding: 3px 8px; color: #FF1493; font-size: 14px; }");
+    otherGroup->setStyleSheet("QGroupBox { border: 3px solid #BFDBFE; border-radius: 8px; margin-top: 10px; padding: 10px; font-weight: bold; } QGroupBox::title { subcontrol-origin: margin; left: 10px; padding: 3px 8px; color: #2563EB; font-size: 14px; }");
 
     QHBoxLayout *otherLayout = new QHBoxLayout();
 
     QPushButton *btnStrlen = new QPushButton("strlen");
     btnStrlen->setMinimumHeight(28);
-    btnStrlen->setStyleSheet("QPushButton { background-color: #FF69B4; color: #000000; font-weight: bold; font-size: 10px; border: 2px solid #C71585; border-radius: 5px; padding: 3px; } QPushButton:hover { background-color: #FF1493; color: #FFFFFF; }");
+    btnStrlen->setStyleSheet("QPushButton { background-color: #3B82F6; color: #000000; font-weight: bold; font-size: 10px; border: 2px solid #1D4ED8; border-radius: 5px; padding: 3px; } QPushButton:hover { background-color: #2563EB; color: #FFFFFF; }");
 
     QPushButton *btnStrtok = new QPushButton("strtok");
     btnStrtok->setMinimumHeight(28);
-    btnStrtok->setStyleSheet("QPushButton { background-color: #FF69B4; color: #000000; font-weight: bold; font-size: 10px; border: 2px solid #C71585; border-radius: 5px; padding: 3px; } QPushButton:hover { background-color: #FF1493; color: #FFFFFF; }");
+    btnStrtok->setStyleSheet("QPushButton { background-color: #3B82F6; color: #000000; font-weight: bold; font-size: 10px; border: 2px solid #1D4ED8; border-radius: 5px; padding: 3px; } QPushButton:hover { background-color: #2563EB; color: #FFFFFF; }");
 
     QPushButton *btnStrxfrm = new QPushButton("strxfrm");
     btnStrxfrm->setMinimumHeight(28);
-    btnStrxfrm->setStyleSheet("QPushButton { background-color: #FF69B4; color: #000000; font-weight: bold; font-size: 10px; border: 2px solid #C71585; border-radius: 5px; padding: 3px; } QPushButton:hover { background-color: #FF1493; color: #FFFFFF; }");
+    btnStrxfrm->setStyleSheet("QPushButton { background-color: #3B82F6; color: #000000; font-weight: bold; font-size: 10px; border: 2px solid #1D4ED8; border-radius: 5px; padding: 3px; } QPushButton:hover { background-color: #2563EB; color: #FFFFFF; }");
 
     QPushButton *btnStrerror = new QPushButton("strerror");
     btnStrerror->setMinimumHeight(28);
-    btnStrerror->setStyleSheet("QPushButton { background-color: #FF69B4; color: #000000; font-weight: bold; font-size: 10px; border: 2px solid #C71585; border-radius: 5px; padding: 3px; } QPushButton:hover { background-color: #FF1493; color: #FFFFFF; }");
+    btnStrerror->setStyleSheet("QPushButton { background-color: #3B82F6; color: #000000; font-weight: bold; font-size: 10px; border: 2px solid #1D4ED8; border-radius: 5px; padding: 3px; } QPushButton:hover { background-color: #2563EB; color: #FFFFFF; }");
 
     otherLayout->addWidget(btnStrlen);
     otherLayout->addWidget(btnStrtok);
@@ -202,17 +202,17 @@ void Task2::setupUI()
     // MyString
     QPushButton *btnMyString = new QPushButton("MyString класс (полный тест)");
     btnMyString->setMinimumHeight(32);
-    btnMyString->setStyleSheet("QPushButton { background-color: #FF1493; color: #000000; font-weight: bold; font-size: 11px; border: 2px solid #C71585; border-radius: 5px; padding: 5px; } QPushButton:hover { background-color: #C71585; color: #FFFFFF; }");
+    btnMyString->setStyleSheet("QPushButton { background-color: #2563EB; color: #000000; font-weight: bold; font-size: 11px; border: 2px solid #1D4ED8; border-radius: 5px; padding: 5px; } QPushButton:hover { background-color: #1D4ED8; color: #FFFFFF; }");
 
     // Результаты
     QGroupBox *resultGroup = new QGroupBox("Результаты тестирования");
-    resultGroup->setStyleSheet("QGroupBox { border: 3px solid #FFB6C1; border-radius: 8px; margin-top: 10px; padding: 10px; font-weight: bold; } QGroupBox::title { subcontrol-origin: margin; left: 10px; padding: 3px 8px; color: #FF1493; font-size: 14px; }");
+    resultGroup->setStyleSheet("QGroupBox { border: 3px solid #BFDBFE; border-radius: 8px; margin-top: 10px; padding: 10px; font-weight: bold; } QGroupBox::title { subcontrol-origin: margin; left: 10px; padding: 3px 8px; color: #2563EB; font-size: 14px; }");
 
     resultText = new QTextEdit();
     resultText->setReadOnly(true);
     resultText->setMinimumHeight(450);
     resultText->setMaximumHeight(600);
-    resultText->setStyleSheet("QTextEdit { background-color: #FFF0F5; border: 2px solid #FFB6C1; border-radius: 8px; font-size: 13px; padding: 15px; color: #000000; font-family: 'Courier New', monospace; }");
+    resultText->setStyleSheet("QTextEdit { background-color: #EFF6FF; border: 2px solid #BFDBFE; border-radius: 8px; font-size: 13px; padding: 15px; color: #000000; font-family: 'Courier New', monospace; }");
     resultText->setPlaceholderText("езультаты тестов будут отображаться здесь");
 
     resultGroup->setLayout(new QVBoxLayout());

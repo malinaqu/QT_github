@@ -1,0 +1,11 @@
+release/main.o
+release/mainwindow.o
+release/task1.o
+release/task2.o
+release/task2_string.o
+release/task3.o
+release/l5_task1_plugin_import.o
+release/moc_mainwindow.o
+release/moc_task1.o
+release/moc_task2.o
+release/moc_task3.o
