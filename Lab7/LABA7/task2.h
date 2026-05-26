@@ -228,8 +228,10 @@ typename SearchTreeBase<Key, Value>::Node* SearchTreeBase<Key, Value>::balanceNo
 template<typename Key, typename Value>
 void SearchTreeBase<Key, Value>::insert(const Key& key, const Value& value)
 {
+    bool existed = (find(key) != nullptr);
     m_root = insert(m_root, key, value);
-    ++m_size;
+    if (!existed)
+        ++m_size;
 }
 
 template<typename Key, typename Value>

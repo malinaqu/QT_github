@@ -28,11 +28,32 @@ void MainWindow::createUI()
     setWindowTitle("ЛР7 - Лабораторная работа");
     resize(1000, 700);
 
-    // Стандартный белый фон
+    // Белая цветовая тема с синими акцентами
     setAutoFillBackground(true);
     QPalette palette;
     palette.setColor(QPalette::Window, Qt::white);
     setPalette(palette);
+
+    setStyleSheet(
+        "QMainWindow, QWidget { background-color: #FFFFFF; color: #111111; }"
+        "QTabWidget::pane { border: 1px solid #111111; background: #FFFFFF; }"
+        "QTabBar::tab { background: #F5F5F5; color: #111111; padding: 8px 14px; "
+        "border: 1px solid #111111; border-bottom: none; border-top-left-radius: 6px; border-top-right-radius: 6px; }"
+        "QTabBar::tab:selected { background: #111111; color: #FFFFFF; font-weight: bold; }"
+        "QTabBar::tab:hover:!selected { background: #E5E5E5; }"
+        "QPushButton { background-color: #111111; color: #FFFFFF; border: 1px solid #111111; border-radius: 6px; "
+        "padding: 7px 12px; font-weight: bold; }"
+        "QPushButton:hover { background-color: #333333; }"
+        "QPushButton:pressed { background-color: #000000; }"
+        "QLineEdit, QSpinBox { background: #FFFFFF; color: #111111; border: 1px solid #111111; "
+        "border-radius: 5px; padding: 5px; }"
+        "QLineEdit:focus, QSpinBox:focus { border: 2px solid #000000; }"
+        "QListWidget, QTreeWidget { background: #FFFFFF; color: #111111; border: 1px solid #111111; "
+        "alternate-background-color: #F3F4F6; }"
+        "QHeaderView::section { background: #111111; color: #FFFFFF; padding: 5px; border: 1px solid #111111; }"
+        "QLabel { color: #111111; }"
+        "QLabel[frameShape=1], QLabel[frameShape=6] { background: #F5F5F5; color: #111111; border: 1px solid #111111; padding: 6px; }"
+    );
 
     m_tabWidget = new QTabWidget(this);
     setCentralWidget(m_tabWidget);

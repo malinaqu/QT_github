@@ -1,3 +1,0 @@
-D:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\LABA6.dir/objects.a
-D:\Qt\Tools\mingw1310_64\bin\ar.exe qc CMakeFiles\LABA6.dir/objects.a @CMakeFiles\LABA6.dir\objects1.rsp
-D:\Qt\Tools\mingw1310_64\bin\g++.exe -g -mwindows -Wl,--whole-archive CMakeFiles\LABA6.dir/objects.a -Wl,--no-whole-archive -o LABA6.exe -Wl,--out-implib,libLABA6.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\LABA6.dir\linkLibs.rsp
